@@ -1,0 +1,13 @@
+name = "UTEM 2.0"
+author = "Grandunks"
+version = "2.5.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0151c9a9d7753cc8172a5248e3a19c7fc1d2b10458b4790d1834a3f17e6773ea"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

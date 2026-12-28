@@ -1,0 +1,8 @@
+name = "Sildur's Vibrant Shaders v2.03 Medium"
+filename = "Sildur's Vibrant Shaders v2.03 Medium.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/z8EjLYqN/versions/jJN881Rl/Sildur%27s%20Vibrant%20Shaders%20v2.03%20Medium.zip"
+hash-format = "sha512"
+hash = "6492a49c4dcd09e4fdeb3606dcc711c5837c3aea820f75e6ba3162944be01bee2c846eb193891a96d35b47f727d49d5cbc29472fd7eb4a129658c2b2d72a99ac"

@@ -1,0 +1,8 @@
+name = "dungeonclaims-neoforge-1.21.1-1.26.12.3"
+filename = "dungeonclaims-neoforge-1.21.1-1.26.12.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c6nvs3dZ/versions/tBSFh3Cq/dungeonclaims-neoforge-1.21.1-1.26.12.3.jar"
+hash-format = "sha512"
+hash = "7a91173397b5e195fabb763c62b619525969f05cdbc1b037cdf5cee9925036093188f52477aae76dda2f3112128b4ba4fa266f5334e4ed3bb899a0f88d0c5edf"

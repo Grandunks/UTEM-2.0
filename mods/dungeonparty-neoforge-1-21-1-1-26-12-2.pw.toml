@@ -1,0 +1,8 @@
+name = "dungeonparty-neoforge-1.21.1-1.26.12.2"
+filename = "dungeonparty-neoforge-1.21.1-1.26.12.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3H2iMejb/versions/CtlVb9Hx/dungeonparty-neoforge-1.21.1-1.26.12.2.jar"
+hash-format = "sha512"
+hash = "529d25290352d1499bb283ed69ea409e3b9603abe3f5f4c25ca797fbb78b77688a38557e52feaa621a17fe3a7fd603bd18fa5c1e276f7130f517efee9ef61c50"

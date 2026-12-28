@@ -1,0 +1,8 @@
+name = "ATi Structures Vanilla V1.4.4 (1.21+)"
+filename = "ATi Structures Vanilla V1.4.4 (1.21+).jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YWVAO3wq/versions/Ul6nNVT5/ATi%20Structures%20Vanilla%20V1.4.4%20%281.21%2B%29.jar"
+hash-format = "sha512"
+hash = "67e1076825f341bdc33c48c34b361b27352e080926908e533c8c83fa70d1b1d31ccabdf12ab6481ec92a163774a2b69f0addbf33129c0685973db1b76ab83a60"

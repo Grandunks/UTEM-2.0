@@ -1,0 +1,8 @@
+name = "dungeonminimap-neoforge-1.21.1-1.26.12.2"
+filename = "dungeonminimap-neoforge-1.21.1-1.26.12.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lYWvCOHr/versions/lQK0COuw/dungeonminimap-neoforge-1.21.1-1.26.12.2.jar"
+hash-format = "sha512"
+hash = "ac5beb7337bb8b077673891e2c1ee1669c950c1992feec70fe8d2138f0911bcd7c98bd4c4a557f9f8dfa8f8390e19bb15f55eede7b5f723c42939cdae9e677e8"

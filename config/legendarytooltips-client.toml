@@ -1,0 +1,30 @@
+[client]
+	# Level 0: Common (Gris suave)
+	level0_names = []
+	level0_start_color = "#FF404040"
+	level0_end_color = "#FF202020"
+	level0_bg_color = "#F0101010"
+
+	# Level 1: Uncommon (Verde esmeralda)
+	level1_names = ["minecraft:iron_sword", "minecraft:iron_pickaxe", "minecraft:iron_axe", "minecraft:iron_helmet", "minecraft:iron_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots", "minecraft:iron_ingot", "minecraft:emerald", "minecraft:golden_apple", "minecraft:shield", "minecraft:bow", "minecraft:crossbow", "create:brass_ingot", "create:precision_mechanism"]
+	level1_start_color = "#FF2ECC71"
+	level1_end_color = "#FF1E8449"
+	level1_bg_color = "#F00E1B12"
+
+	# Level 2: Rare (Azul zafiro)
+	level2_names = ["minecraft:diamond", "minecraft:diamond_sword", "minecraft:diamond_pickaxe", "minecraft:diamond_axe", "minecraft:diamond_helmet", "minecraft:diamond_chestplate", "minecraft:diamond_leggings", "minecraft:diamond_boots", "minecraft:trident", "minecraft:enchanted_book", "minecraft:totem_of_undying", "minecraft:elytra", "minecraft:mace", "refinedstorage:wireless_grid", "refinedstorage:creative_wireless_grid", "waystones:waystone", "waystones:warp_stone", "explorerscompass:explorerscompass", "naturescompass:naturescompass", "paragliders:paraglider"]
+	level2_start_color = "#FF3498DB"
+	level2_end_color = "#FF1B4F72"
+	level2_bg_color = "#F00C1622"
+
+	# Level 3: Epic (Púrpura arcano)
+	level3_names = ["minecraft:netherite_ingot", "minecraft:netherite_sword", "minecraft:netherite_pickaxe", "minecraft:netherite_axe", "minecraft:netherite_helmet", "minecraft:netherite_chestplate", "minecraft:netherite_leggings", "minecraft:netherite_boots", "minecraft:nether_star", "minecraft:beacon", "minecraft:enchanted_golden_apple", "minecraft:heavy_core", "sophisticatedbackpacks:netherite_backpack", "sophisticatedstorage:netherite_barrel", "sophisticatedstorage:netherite_chest"]
+	level3_start_color = "#FFA855F7"
+	level3_end_color = "#FF581C87"
+	level3_bg_color = "#F0180D24"
+
+	# Level 4: Legendary / Boss & Reliquias (Dorado / Naranja mítico)
+	level4_names = ["minecraft:dragon_egg", "minecraft:dragon_head", "cataclysm:*", "bosses_rise:*", "block_factorys_bosses:*", "armageddon_mod:*", "simplyswords:*", "mowziesmobs:*", "aquamirae:*", "l2hostility:*", "l2complements:*", "treasurebags:treasure_bag", "artifacts:*", "relics:*"]
+	level4_start_color = "#FFFFB833"
+	level4_end_color = "#FFD9461E"
+	level4_bg_color = "#F0211208"

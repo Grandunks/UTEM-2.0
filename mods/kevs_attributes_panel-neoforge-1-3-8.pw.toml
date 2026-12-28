@@ -1,0 +1,8 @@
+name = "kevs_attributes_panel-neoforge-1.3.8"
+filename = "kevs_attributes_panel-neoforge-1.3.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1hQgsACh/versions/oZUSkCKS/kevs_attributes_panel-neoforge-1.3.8.jar"
+hash-format = "sha512"
+hash = "45d6d9822b5db2275ddb4a670061d96bd8f291328ae37c1d2df39a9d7ea5d9de816b24941ffc2159d54ce8f5334188f2cb6f4488e984297e99cc56552e4b6fbc"

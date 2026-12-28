@@ -1,0 +1,8 @@
+name = "grim-kingdoms-lost-structures-ruins-vanilla-edition-v1.0.0 1.21+"
+filename = "grim-kingdoms-lost-structures-ruins-vanilla-edition-v1.0.0 1.21+.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yclIRcrN/versions/4ethS4GQ/grim-kingdoms-lost-structures-ruins-vanilla-edition-v1.0.0.jar"
+hash-format = "sha512"
+hash = "204e0cc4404f3f2cd604c7730bd6e7d8e20628d17b1442e3aa2e3ca173e3fdcec512569d2f88f2b153d092a13b18a061706fbb7e4221ff658f98718d584a616a"
