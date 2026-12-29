@@ -34,7 +34,7 @@ hash = "89cbb1e496b6fb045cb19d78dd31e43c28b8fe9498b296d94265645d558851ed"
 
 [[files]]
 file = "config/easy_mob_farm/mob_farm.cfg"
-hash = "e35ac82bec39ac73c23555a23f9432971d26c5d0d06994bf3468d2850efe69f6"
+hash = "49b7eeda1768eacdf297b91dafbede62725279214e7f22f2ccd4747b2fc8ecca"
 
 [[files]]
 file = "config/easy_mob_farm/mob_farm_bonus.cfg"
