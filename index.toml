@@ -585,11 +585,6 @@ hash = "06898617101946d4e51632e0aeeb65c8de1eb1c633205912b56a108eb3449008"
 metafile = true
 
 [[files]]
-file = "mods/jewelry_reforged-neoforge-1-1-0-1-21-1.pw.toml"
-hash = "21a32760f9cf20a55822a33a92c18ae9dd6501911ee00528884327b265e82252"
-metafile = true
-
-[[files]]
 file = "mods/jewelry-neoforge-2-5-1-1-21-1.pw.toml"
 hash = "b7ab9a8e8cf03771b082ca0369f9a6493624db07be0a2a59247f80b3fb3a902c"
 metafile = true

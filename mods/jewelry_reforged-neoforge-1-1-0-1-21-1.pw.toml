@@ -1,8 +1,0 @@
-name = "jewelry_reforged-neoforge-1.1.0+1.21.1"
-filename = "jewelry_reforged-neoforge-1.1.0+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/QZJ6GVAi/versions/hfAm2fxe/jewelry_reforged-neoforge-1.1.0%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "6b4123576c25ffac418e985f2f8706cc8ac8d4eedabaab7205f8d9fb2f06b369fff935ff8f26362680f68a023d2dec2fdc34d8c6d77000dadec39ff0dcf27f17"
