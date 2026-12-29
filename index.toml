@@ -135,6 +135,11 @@ hash = "b8c8cf0ef6d8f3779dccaf8aa356e6adb2cce575c363097d06175a73e84807a1"
 metafile = true
 
 [[files]]
+file = "mods/additional_rpg_jewelry-neoforge-2-4-1-1-21-1.pw.toml"
+hash = "7efd6f8d62140bb428477b420cf62632c886eda63175350716d5dc8e6a383705"
+metafile = true
+
+[[files]]
 file = "mods/adventuredungeons-neoforge-1-21-1-3-1.pw.toml"
 hash = "b79e7bfccc7b21d1fe52508ce8beac778f075adb6e9e78d0bd0665af8f845f91"
 metafile = true
@@ -255,6 +260,11 @@ hash = "dd63ee1139493635808066d4be83f46ff79ac3e3cab901190966673fcf1b9e06"
 metafile = true
 
 [[files]]
+file = "mods/chargedcharms-1-21-1-2-2-1-4-neoforge.pw.toml"
+hash = "ecca4f3558347df5d18b172090ce0adcdf0bc6024e7949d89be3f4e093c2bac9"
+metafile = true
+
+[[files]]
 file = "mods/chat_heads-0-15-7-neoforge-1-21.pw.toml"
 hash = "32c24d72692448798187d5350c45b42c20e89d2acafcea66cdc80c32c0f3e16a"
 metafile = true
@@ -355,6 +365,11 @@ hash = "3140c3b0c69fa411a120aae7fea6c13ed3fbd4fd6ca94609bd06bb0445403425"
 metafile = true
 
 [[files]]
+file = "mods/curseofpandora-3-0-7.pw.toml"
+hash = "57060b62e0f4ba4098d7f6da78a954a738caa38d7f20441f2638e4f72a209fb6"
+metafile = true
+
+[[files]]
 file = "mods/dnt-nether-fortress-overhaul-v2-4-neoforge.pw.toml"
 hash = "43c9177a817806cf7828d6b4e611c7a254cf2145a30a18589c85437dcff00638"
 metafile = true
@@ -422,6 +437,11 @@ metafile = true
 [[files]]
 file = "mods/enchdesc-neoforge-1-21-1-21-1-11.pw.toml"
 hash = "769811382399db398ca827500b4e305cff15d599b9b53a03dff0b29d8e57bf9c"
+metafile = true
+
+[[files]]
+file = "mods/enigmaticlegacyplus-1-21-1-1-1-2.pw.toml"
+hash = "e85a6598863d618151bc4ead73ca236ec99abf5527ecc871476ec72f266fe376"
 metafile = true
 
 [[files]]
@@ -557,6 +577,11 @@ metafile = true
 [[files]]
 file = "mods/jei-1-21-1-neoforge-19-76-1-484.pw.toml"
 hash = "06898617101946d4e51632e0aeeb65c8de1eb1c633205912b56a108eb3449008"
+metafile = true
+
+[[files]]
+file = "mods/jewelry_reforged-neoforge-1-1-0-1-21-1.pw.toml"
+hash = "21a32760f9cf20a55822a33a92c18ae9dd6501911ee00528884327b265e82252"
 metafile = true
 
 [[files]]
@@ -712,6 +737,11 @@ metafile = true
 [[files]]
 file = "mods/mutantmonsters-v21-1-1-1-21-1-neoforge.pw.toml"
 hash = "9612a3e66dca7404d72086d5e7a8cf5ab89e5f107efeab44cdf996c36acfd6a5"
+metafile = true
+
+[[files]]
+file = "mods/nameless-trinkets-neoforge-1-21-1-1-2-5.pw.toml"
+hash = "bd22cf86362d431bf58be34d7c865a2189b8045b6479052a7bac7ef72a7dbb73"
 metafile = true
 
 [[files]]
@@ -1015,7 +1045,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "94675f3f244ea34a42f8f01a5fa6e06f7ca015dc5665d9bf946fd7e0ba30bb4c"
+hash = "2b0b160736fc28b62136c22174ef4762317681ecd8d52b026660a4fcc9cc6f84"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"
