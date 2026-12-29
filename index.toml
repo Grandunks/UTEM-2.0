@@ -90,7 +90,7 @@ hash = "0622891cea3c6f2dae07721e5efdff0b7220cb95b5a38e938144d84a191e3924"
 
 [[files]]
 file = "config/paladins/equipment_v2.json"
-hash = "3797614be4c0432a1ac493ba82d8870193ec7ffca7039b02eef24f3fc1bad037"
+hash = "68d64f3af7b6f80bd33fd60c0f22f9bd2ae29c7ee343ea4f7ec9fd2fb4c0c5dd"
 
 [[files]]
 file = "config/particle_core_config.toml"
