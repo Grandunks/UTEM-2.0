@@ -255,6 +255,11 @@ hash = "a8c4899b92f5e7407cde9079ef0b292583fa4d856b2a57cd1a227409572a0c7c"
 metafile = true
 
 [[files]]
+file = "mods/caelus-neoforge-7-0-1-1-21-1.pw.toml"
+hash = "4b85dfd3bb4c013002ba82b4c3cbe86a23f06b7113b5627a841f655c2be49795"
+metafile = true
+
+[[files]]
 file = "mods/carryon-neoforge-1-21-1-2-2-8.pw.toml"
 hash = "dd63ee1139493635808066d4be83f46ff79ac3e3cab901190966673fcf1b9e06"
 metafile = true
