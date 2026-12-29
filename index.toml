@@ -81,6 +81,10 @@ file = "config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
 [[files]]
+file = "config/lne_rogues/tweaks_v2.json"
+hash = "e59972ff15181c4e36bcf5fe5e4df93712e0a8fe468f479986dafb16bf465841"
+
+[[files]]
 file = "config/modernfix-common.toml"
 hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
@@ -1015,7 +1019,7 @@ metafile = true
 
 [[files]]
 file = "mods/utem_overenchant-1.21.1-1.0.0.jar"
-hash = "0974d724b183d0563f60c47805288c02cb8ce6ac200bff51c19f534f06ffd801"
+hash = "f22a8427f3707c73950728d5e35f15d9ba7328c7e2c8da2fe07f110a7f9be65a"
 
 [[files]]
 file = "mods/villagerconfig-neoforge-4-5-4-1-21-1.pw.toml"
@@ -1059,7 +1063,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "d4b16751498dab805ebf23bd430c426de0c0c0e96b36b8af6f0d3ab2c48b2ede"
+hash = "2fb59ca6f51050c2fc79212f86d84a13166a634a11bfb4015d421d0674f0ff26"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"
