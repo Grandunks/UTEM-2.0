@@ -270,6 +270,11 @@ hash = "ecca4f3558347df5d18b172090ce0adcdf0bc6024e7949d89be3f4e093c2bac9"
 metafile = true
 
 [[files]]
+file = "mods/charmofundying-neoforge-9-1-0-1-21-1.pw.toml"
+hash = "625d0cb91dca32e92e69ddfbea5935037528d6ec59caedf13d84aa18c8ea7d18"
+metafile = true
+
+[[files]]
 file = "mods/chat_heads-0-15-7-neoforge-1-21.pw.toml"
 hash = "32c24d72692448798187d5350c45b42c20e89d2acafcea66cdc80c32c0f3e16a"
 metafile = true
@@ -437,6 +442,11 @@ metafile = true
 [[files]]
 file = "mods/elemental_wizards_rpg-neoforge-3-2-4-1-21-1.pw.toml"
 hash = "ae2e8512d8a8bcb8fbb676a072e1889fdbfd8b8320a012d9161d7875a82bc8a0"
+metafile = true
+
+[[files]]
+file = "mods/elytraslot-neoforge-9-0-2-1-21-1.pw.toml"
+hash = "96387b7944400f92d75c3db4c10aecb9a291ff399049608a27a2c178e49c0a55"
 metafile = true
 
 [[files]]
@@ -1045,7 +1055,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "2b0b160736fc28b62136c22174ef4762317681ecd8d52b026660a4fcc9cc6f84"
+hash = "dd206d8555fee70ee7f3fc5673140a38aca5e6931f0c9f5bd1eec00a7a11e82a"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"
