@@ -89,6 +89,10 @@ file = "config/modernfix-mixins.properties"
 hash = "0622891cea3c6f2dae07721e5efdff0b7220cb95b5a38e938144d84a191e3924"
 
 [[files]]
+file = "config/mrpg_lib/tweaks_v2.json"
+hash = "9869b7025aa77f696806f21699315d09fff152dc23218fd2756a77370739f76e"
+
+[[files]]
 file = "config/paladins/equipment_v2.json"
 hash = "041ccd9a4828d8f5ff8c2daeb1b5a585a61decef775b44b317cf4072494203f8"
 
@@ -1055,7 +1059,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "dd206d8555fee70ee7f3fc5673140a38aca5e6931f0c9f5bd1eec00a7a11e82a"
+hash = "cce79daa0ebf91609b142dea75bef3869416d270e22fee6e77f440f638da532d"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"

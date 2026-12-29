@@ -1,12 +1,12 @@
 name = "UTEM 2.0"
 author = "Grandunks"
-version = "2.6.5"
+version = "2.6.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cf96aa3b434fc7f8b245648eedd11651caa533689dd98bad62ff9df46e8ce39e"
+hash = "3c78dfe9e542a5c36975b789f07b3631c7eed7f469285365e1cae5308acd2834"
 
 [versions]
 minecraft = "1.21.1"
