@@ -1019,7 +1019,7 @@ metafile = true
 
 [[files]]
 file = "mods/utem_overenchant-1.21.1-1.0.0.jar"
-hash = "f22a8427f3707c73950728d5e35f15d9ba7328c7e2c8da2fe07f110a7f9be65a"
+hash = "ed2f57ae67e56a648c810ff50878ad11d8dcc6951a728ff64ed1cc9bbe73caa9"
 
 [[files]]
 file = "mods/villagerconfig-neoforge-4-5-4-1-21-1.pw.toml"
@@ -1063,7 +1063,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "2fb59ca6f51050c2fc79212f86d84a13166a634a11bfb4015d421d0674f0ff26"
+hash = "21b7fa3e8387aed42e087b51e7da4394a5042278cd882529f9c1a4bb93b8fcc2"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"
