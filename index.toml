@@ -1063,7 +1063,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "a23c12b0a50cc1508be99810d7548d3978c893ea025937172f10506448be3c1e"
+hash = "92eaa408db447f31a5cf3d55b382354de3e92ee6d9aa4608974ad2f54b0a8494"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"
