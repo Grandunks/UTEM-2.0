@@ -1019,7 +1019,7 @@ metafile = true
 
 [[files]]
 file = "mods/utem_overenchant-1.21.1-1.0.0.jar"
-hash = "d45d394adec04d92235744dcdcac8e1c9c4de9023834d169d41060267f562231"
+hash = "6e01ac0efdda506a09febaa2a757c9650bfc450d677b1bdf3616501c63d970b1"
 
 [[files]]
 file = "mods/villagerconfig-neoforge-4-5-4-1-21-1.pw.toml"
