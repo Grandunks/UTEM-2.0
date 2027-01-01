@@ -343,6 +343,10 @@ hash = "afcd50a7324dda9515b069ce04e30b74e160810ec1a63f3fd9c7d71fe9a00f51"
 metafile = true
 
 [[files]]
+file = "mods/create_hotrock-1.21.1-0.2.1.jar"
+hash = "306d70a11f43e6a0e468a994c2a0e6ba1aa3142f4921e96663b9176dd74ca0d5"
+
+[[files]]
 file = "mods/createcobblestone-1-5-1-neoforge-1-21-1-160.pw.toml"
 hash = "36c5593fa459f81a62001332803426c5d2734c65715383136bfcbb2ac7635ca2"
 metafile = true
@@ -1063,7 +1067,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/UTEM-Espanol.zip"
-hash = "92eaa408db447f31a5cf3d55b382354de3e92ee6d9aa4608974ad2f54b0a8494"
+hash = "d3bb726f75bb8c6b29ccca0f52366cff80fccd6df237987c8d2cf1f04a6c9c6e"
 
 [[files]]
 file = "shaderpacks/bliss_v2-1-2_-chocapic13_shaders_edit.pw.toml"
